@@ -1,0 +1,9 @@
+{
+  "bot_token": "PUT_TOKEN_HERE",
+  "ptc_phone": "",
+  "tg_bot_token": "",
+  "tg_admin_id": "",
+  "sales_worker": "",
+  "sales_secret": "",
+  "cache_minutes": 30
+}

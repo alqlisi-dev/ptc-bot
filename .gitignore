@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local secrets, personal numbers, cache & logs
+config.json
+numbers.json
+last_cache.json
+daily_state.json
+*.log
+.env
